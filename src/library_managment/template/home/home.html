@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+</head>
+<body>
+    <div class="main_body" style="width: 100%;height: 800px;background-color: aquamarine; padding: 15px;">
+        <div class="header" style="width: 100%;height: 150px;background-color: chartreuse; color: black;display: flex;padding: 10px;flex-direction: row 3;justify-content:center;">
+            <div class="title" style="width: 45%;color: black padding:7px;">
+                <h1 class="heading" style="display: flex; align-items: center;justify-content: center;">LIBRARY</h1>
+            </div>
+            <div class="profile" style="width: 30%;display: flex;justify-content:center;margin-right: 20px;background-color: red;align-items: center; font-size: 25px;">
+                <!-- <img src="" alt="profile" class="profile icon"> -->
+                <a href="{% url 'profile' %}">
+                    <img src="" alt="profile" class="profile icon">
+
+                </a>
+            </div>
+            <div class="signup" style="width: 25%; background-color: blue;display: flex;align-items: center;justify-content: center;">
+                <!-- <a href="{% url 'signup' %}">
+                    <button class="signup-button" style="color: aqua; width: 25px;height: 10px;">signup</button>
+                </a> -->
+                <button class="signup-button" style="background-color: cyan;width: 25%;"><a href="{% url 'signup' %}"></a>signup</button>
+                <br>
+                <br>
+                <a href="{% url 'login' %}">signin</a>
+            </div>
+
+        </div>
+        <div class="content" style="width: 98%;height:500px;background-color: gold;padding: 15px;">
+
+        </div>
+        <div class="footer" style="width: 100%;height: 100px;background-color: aquamarine;color: black;">
+
+        </div>
+    </div>
+
+</body>
+</html>
